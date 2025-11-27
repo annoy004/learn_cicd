@@ -5,6 +5,7 @@ export default async function Home() {
 
   return (
    <div>
+    
     {user?.username}
     {user?.password}
 
